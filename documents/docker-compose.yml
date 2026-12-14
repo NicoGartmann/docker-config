@@ -7,7 +7,7 @@ services:
     restart: unless-stopped
 
   paperless-db:
-    image: postgres:18.7
+    image: postgres:19.0
     container_name: paperless-db
     environment:
       POSTGRES_DB: paperless
